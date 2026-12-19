@@ -28,10 +28,6 @@
 
   ---
 
-  <img src="./anim.jpg" width="400" alt="Anime coding" style="max-width: 100%; height: auto;" />
-
-  ---
-
 </div>
 
 ¡Hola! Soy **Fátima Zahra Yaagoub**, tengo 20 años y actualmente curso **2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)** 💻✨
